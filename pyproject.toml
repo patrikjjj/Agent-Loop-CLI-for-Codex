@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-loop"
+version = "0.1.0"
+description = "Iterative Codex loop runner for repeated workspace improvement tasks."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+agent-loop = "agent_loop.loop:main"
+
+[tool.setuptools.packages.find]
+include = ["agent_loop", "agent_loop.*"]
